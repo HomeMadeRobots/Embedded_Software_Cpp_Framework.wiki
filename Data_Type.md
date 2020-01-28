@@ -27,7 +27,7 @@ The Basic_Integer_Types are implemented using the types defined in <stdint.h>.
 
 The Basic_Boolean_Type boolean is implemented using the C++ type `bool`
 
-<a name="Basic_Floating_Point_Type"/>## Basic_Floating_Point_Type
+## Basic_Floating_Point_Type <a name="Basic_Floating_Point_Type"/>
 
 The Basic_Floating_Point_Types are implemented using the native C++ floating point data types.
 
