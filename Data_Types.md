@@ -57,6 +57,35 @@ typedef enum E_IO_LEVEL {
 
 ## Physical_Data_Type
 
+A Physical_Data_Type is implemented using the `typedef` specifier. It defines the Physical_Data_Type name as its Based_Data_Type_Ref (a Basic_Integer_Type).
+
+The following Physical_Data_Type:
+
+![Physical_Data_Typemodel example](https://github.com/HomeMadeRobots/Embedded_Software_Cpp_Framework/blob/master/doc/Physical_Data_Type_Example.jpg)
+
+is implemented as follow :
+
+```cpp
+#ifndef T_VOLTAGE_H
+#define T_VOLTAGE_H
+
+#include "stdint.h"
+
+/* Physical_Data_Type */
+/*
+Allows to model a data representing a voltage with a resolution of 0.004887 V. 
+(Typically used to represent a data from 0 to 5 V.)
+*/
+/*
+Unit : V
+Resolution : 0.004887
+Offset : 0
+*/
+typedef uint16_t T_VOLTAGE;
+
+#endif
+```
+
 ## Structured_Data_Type
 
 
