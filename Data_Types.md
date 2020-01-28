@@ -36,7 +36,7 @@ An Enumerated_Data_Type is implemented using the `typedef` specifier with the `e
 
 The following Enumerated_Data_Type :
 
-![Enumerated_Data_Type model example](https://github.com/HomeMadeRobots/Embedded_Software_Cpp_Framework/doc/Enumerated_Data_Type_Example.jpg)
+![Enumerated_Data_Type model example](https://github.com/HomeMadeRobots/Embedded_Software_Cpp_Framework/blob/master/doc/Enumerated_Data_Type_Example.jpg)
 
 is implemented as follow :
 
@@ -53,3 +53,10 @@ typedef enum E_IO_LEVEL {
 
 #endif
 ```
+## Array_Data_Type
+
+## Physical_Data_Type
+
+## Structured_Data_Type
+
+
